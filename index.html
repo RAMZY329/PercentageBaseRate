@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Percentage = Base x Rate Quiz</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="quiz-container">
+        <h2 style="margin-bottom: 0; color: #2a4d8f;">SUMIMAO NHS</h2>
+        <h1>Percentage = Base × Rate Quiz</h1>
+        <label for="username">Name: </label>
+        <input id="username" type="text" placeholder="Enter your name" style="margin-bottom:8px;">
+        <div id="user-display" style="margin-bottom:8px; font-weight:bold;"></div>
+        <div id="question-area">
+            <div id="question"></div>
+            <div id="choices"></div>
+        </div>
+        <div id="score" style="margin:12px 0; font-weight:bold;"></div>
+        <div id="feedback"></div>
+        <button id="next-btn" style="display:none;">Next Question</button>
+        <button id="sample-problem-btn">Show Example Problem</button>
+        <div id="sample-problem-section" style="display:none; margin-top:24px;">
+            <h2>Example Problem</h2>
+            <div id="sample-problem"></div>
+            <div id="sample-solution" style="margin-top:10px;"></div>
+            <div id="sample-explanation" style="margin-top:10px; color:#555;"></div>
+        </div>
+    </div>
+    <script src="quiz.js"></script>
+</body>
+</html>
